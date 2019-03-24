@@ -1,0 +1,1 @@
+Here's the Ele-mental Wiki, will be putting random stuff here and fleshing it out as the game comes into shape
